@@ -1,0 +1,11 @@
+# Dark theme to match the Rescue Arena styling, so text stays readable
+# for visitors whose browser or system is set to light mode.
+[theme]
+base = "dark"
+primaryColor = "#53e3ff"
+backgroundColor = "#080f1b"
+secondaryBackgroundColor = "#101c2b"
+textColor = "#e6eef9"
+
+[browser]
+gatherUsageStats = false
