@@ -2,6 +2,7 @@
 #Game of Thrones Houses Graph
 
 import json
+from pathlib import Path
 import matplotlib.pyplot as plt
 import seaborn as sns
 import networkx as nx
@@ -15,9 +16,13 @@ from pyvis.network import Network
 st.title("Task2: infographic of relationships between characters in the Game of Thrones")
 
 
+#folder this app lives in, so the data path works from any working directory
+APP_DIR = Path(__file__).resolve().parent
+
+
 #load json data
 with open(
-    "data/game-of-thrones-characters-groups.json",
+    APP_DIR / "data" / "game-of-thrones-characters-groups.json",
     "r",
     encoding="utf-8"
 ) as file:

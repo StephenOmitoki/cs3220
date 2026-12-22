@@ -1,6 +1,8 @@
 #AI Lab A1 Part 1
 #Game of Thrones kings battle graph
 
+from pathlib import Path
+
 import pandas as pd
 from pyvis.network import Network
 import streamlit as st
@@ -11,8 +13,12 @@ import streamlit.components.v1 as components
 st.title("Game of Thrones Kings Battle Graph")
 
 
+#folder this app lives in, so the data path works from any working directory
+APP_DIR = Path(__file__).resolve().parent
+
+
 #Loading the data
-data = pd.read_csv("data/game-of-thrones-battles.csv")
+data = pd.read_csv(APP_DIR / "data" / "game-of-thrones-battles.csv")
 
 
 #select required columns
