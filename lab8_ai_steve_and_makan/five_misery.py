@@ -43,7 +43,7 @@ def minimax(counter, player):
 
 
 def smart_move(counter):
-    """Choose O's move using Minimax."""
+    """Choose O's move using Minmax."""
     best_score = -2           # Lower than either possible score.
     best_move = 1
 
@@ -59,7 +59,7 @@ def smart_move(counter):
 
 
 def play(human):
-    """Play one game. X is human or random, and O uses Minimax."""
+    """Play one game. X is human or random, and O uses Minmax."""
     counter = 1
     player = "X"
 
