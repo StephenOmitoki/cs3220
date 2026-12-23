@@ -17,7 +17,7 @@ def other(player):
     return "X"
 
 
-def minimax(counter, player):
+def minmax(counter, player):
     """Return the best possible score for O from this state."""
 
     # 'player' is the person whose turn would come NEXT.
@@ -33,7 +33,7 @@ def minimax(counter, player):
     for move in (1, 2, 3):
         next_counter = counter + move
         next_player = other(player)
-        score = minimax(next_counter, next_player)
+        score = minmax(next_counter, next_player)
         scores.append(score)
 
     # All scores are from O's point of view.
@@ -49,7 +49,7 @@ def smart_move(counter):
 
     for move in (1, 2, 3):
         # Imagine O makes this move. It would then be X's turn.
-        score = minimax(counter + move, "X")
+        score = minmax(counter + move, "X")
 
         if score > best_score:
             best_score = score
